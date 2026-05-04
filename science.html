@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Science — NeuroGuard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="NeuroGuard Home"><span class="logo-mark" aria-hidden="true"></span>NeuroGuard</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-page">Home</a></li>
+        <li><a href="tool.html" class="nav-page">Tool</a></li>
+        <li><a href="science.html" class="nav-page">Science</a></li>
+        <li><a href="about.html" class="nav-page">Our Story</a></li>
+        <li><a href="tool.html" class="btn-nav-cta">Run Analysis</a></li>
+      </ul>
+    </nav>
+
+    <header class="page-header fade-in">
+      <h1>The Science</h1>
+      <p>How the NeuroGuard demo engine thinks about cerebral blood flow, metrics, and the gap in today’s stroke detection pipeline.</p>
+    </header>
+
+    <main class="container section" style="padding-top: 0">
+      <section class="science-block fade-in">
+        <h2 class="section-title">Simulation Engine</h2>
+        <p class="section-lead">
+          NeuroGuard’s public demo does not run a full Navier–Stokes solver in the browser. Instead, it uses transparent weighted formulas inspired by vascular resistance and metabolic stress — a <em>computable narrative</em> that mirrors how physicists think about flow networks. The full research vision is to couple biomarkers to higher-fidelity models; this prototype keeps math legible for judges, teachers, and patients.
+        </p>
+      </section>
+
+      <section class="science-block fade-in">
+        <h2 class="section-title">Why Blood Flow Physics?</h2>
+        <p class="text-muted">
+          Poiseuille’s law states that for laminar flow in a cylindrical tube, flow rate scales with the fourth power of radius and inversely with length and viscosity — <code style="color: var(--accent)">Q ∝ ΔP · r⁴</code>. Clinically, that nonlinearity is why small vascular changes can matter disproportionately. The animation below is a stylized vessel with parabolic flow lines — an educational metaphor, not patient-specific imaging.
+        </p>
+        <div class="diagram-box">
+          <svg class="poiseuille-svg" viewBox="0 0 400 200" role="img" aria-labelledby="poisTitle poisDesc">
+            <title id="poisTitle">Poiseuille-style flow through a vessel</title>
+            <desc id="poisDesc">A tube narrows in the center; animated streamlines suggest faster flow in the wide sections and resistance in the narrow section.</desc>
+            <defs>
+              <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1f2937" />
+                <stop offset="100%" stop-color="#0a0f1e" />
+              </linearGradient>
+              <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.1" />
+                <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.55" />
+                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.1" />
+              </linearGradient>
+            </defs>
+            <rect width="400" height="200" fill="rgba(59,130,246,0.04)" rx="12" />
+            <path
+              id="vesselOuter"
+              d="M 30 100 L 120 100 Q 200 40 280 100 L 370 100"
+              fill="none"
+              stroke="url(#wallGrad)"
+              stroke-width="36"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              opacity="0.9"
+            />
+            <path d="M 30 100 L 120 100 Q 200 40 280 100 L 370 100" fill="none" stroke="#3b82f6" stroke-width="2" stroke-opacity="0.35" />
+            <path class="flow-line" d="M 40 92 C 100 70 140 130 200 100" />
+            <path class="flow-line" d="M 40 108 C 110 130 150 70 200 100" style="animation-delay: 0.15s" />
+            <path class="flow-line" d="M 200 100 C 250 70 300 130 360 92" />
+            <path class="flow-line" d="M 200 100 C 260 130 310 70 360 108" style="animation-delay: 0.2s" />
+            <circle cx="200" cy="100" r="10" fill="rgba(59,130,246,0.25)" stroke="#3b82f6" stroke-width="2">
+              <animate attributeName="r" values="8;14;8" dur="2.2s" repeatCount="indefinite" />
+              <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2.2s" repeatCount="indefinite" />
+            </circle>
+            <text x="24" y="26" fill="#9ca3af" font-size="11" font-family="Inter, sans-serif">ΔP drives Q</text>
+            <text x="260" y="26" fill="#9ca3af" font-size="11" font-family="Inter, sans-serif">r⁴ sensitivity (conceptual)</text>
+          </svg>
+        </div>
+      </section>
+
+      <section class="science-block fade-in">
+        <h2 class="section-title">The Three Metrics</h2>
+        <div class="grid-3">
+          <article class="card card-glow">
+            <h3 style="margin-top: 0; color: var(--accent); font-size: 1rem">Vascular Flow Efficiency</h3>
+            <svg viewBox="0 0 200 80" width="100%" height="80" aria-hidden="true">
+              <path d="M10 60 L190 60" stroke="#374151" stroke-width="4" stroke-linecap="round" />
+              <path d="M10 60 L150 60" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" />
+              <polygon points="150,60 140,54 140,66" fill="#3b82f6" />
+              <rect x="70" y="20" width="60" height="22" rx="6" fill="rgba(59,130,246,0.15)" stroke="#3b82f6" stroke-width="1" />
+              <text x="100" y="35" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="Inter,sans-serif">Resistance</text>
+            </svg>
+            <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0">
+              Encodes how modeled perfusion responds to systolic pressure and cholesterol — proxies for vessel compliance and lipid-driven impedance in this demo.
+            </p>
+          </article>
+          <article class="card card-glow">
+            <h3 style="margin-top: 0; color: var(--accent); font-size: 1rem">Neuronal Oxygen Coherence</h3>
+            <svg viewBox="0 0 200 80" width="100%" height="80" aria-hidden="true">
+              <path d="M20 50 Q60 20 100 50 T180 50" fill="none" stroke="#374151" stroke-width="3" />
+              <path d="M20 50 Q60 20 100 50 T180 50" fill="none" stroke="#10b981" stroke-width="3" stroke-dasharray="6 6">
+                <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="1.5s" repeatCount="indefinite" />
+              </path>
+              <circle cx="100" cy="50" r="6" fill="rgba(16,185,129,0.3)" stroke="#10b981" stroke-width="2" />
+            </svg>
+            <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0">
+              Summarizes metabolic perturbations (glucose, homocysteine) that can destabilize oxygen delivery dynamics at the microvascular level — simplified to a single interpretable curve.
+            </p>
+          </article>
+          <article class="card card-glow">
+            <h3 style="margin-top: 0; color: var(--accent); font-size: 1rem">Inflammatory Stress Index</h3>
+            <svg viewBox="0 0 200 80" width="100%" height="80" aria-hidden="true">
+              <rect x="30" y="25" width="140" height="30" rx="8" fill="rgba(239,68,68,0.08)" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 4" />
+              <path d="M45 40 H155" stroke="#ef4444" stroke-width="3" stroke-linecap="round" opacity="0.6">
+                <animate attributeName="opacity" values="0.3;0.9;0.3" dur="1.8s" repeatCount="indefinite" />
+              </path>
+            </svg>
+            <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0">
+              A compact index of modeled inflammatory tone from homocysteine and BMI. Higher values pull the composite cerebral energy score downward in the demo weighting.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="science-block fade-in">
+        <h2 class="section-title">The Cerebral Energy Score</h2>
+        <p class="text-muted">The demo composes three modeled channels into one 0–1 score — weighted toward flow and coherence, with a corrective term from inflammatory stress.</p>
+        <div class="diagram-box formula-visual" aria-label="Weighted formula">
+          <span class="formula-box">0.4 × VFE</span>
+          <span>+</span>
+          <span class="formula-box">0.4 × NOC</span>
+          <span>+</span>
+          <span class="formula-box">0.2 × (1 − ISI)</span>
+          <span>=</span>
+          <span class="formula-box" style="border-color: rgba(16, 185, 129, 0.45)">CES</span>
+        </div>
+        <p class="text-muted" style="font-size: 0.88rem">
+          VFE = Vascular Flow Efficiency, NOC = Neuronal Oxygen Coherence, ISI = Inflammatory Stress Index, CES = Cerebral Energy Score. Values are clamped to [0, 1] in the tool.
+        </p>
+      </section>
+
+      <section class="science-block fade-in">
+        <h2 class="section-title">What Exists Today vs NeuroGuard</h2>
+        <p class="section-lead">A simplified timeline of the stroke-detection gap this project is aimed at — not a regulatory positioning.</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h4>Clinical standards</h4>
+            <p>Framingham-style factors, ASCVD calculators, and episodic blood pressure checks — powerful population tools, but not continuous flow simulators for individual cerebral perfusion.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>Imaging when symptoms appear</h4>
+            <p>MRI/CT and angiography excel after an event or high suspicion, yet are not deployed as daily screening for asymptomatic micro-stress.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>The gap</h4>
+            <p>Early hemodynamic and metabolic coupling can evolve quietly while labs still look “mostly fine.” NeuroGuard explores a patient-legible bridge concept.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>NeuroGuard prototype</h4>
+            <p class="mb-0">A transparent, browser-based teaching model that visualizes composite stress — explicitly labeled as research, not diagnosis.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="science-block fade-in citations">
+        <h2 class="section-title" style="font-size: 1.25rem">References (placeholders)</h2>
+        <ol>
+          <li>[1] Framingham Heart Study — foundational longitudinal cardiovascular and stroke risk epidemiology.</li>
+          <li>[2] WHO Stroke Report 2023 — global mortality, morbidity, and prevention framing.</li>
+          <li>[3] Replace with peer-reviewed sources you personally cite in your write-up (DOI links encouraged).</li>
+        </ol>
+      </section>
+
+      <section class="science-block fade-in data-sources" aria-labelledby="data-sources-heading">
+        <h2 class="section-title" id="data-sources-heading">Data Sources</h2>
+        <p class="section-lead">Real-world datasets informing NeuroGuard’s research direction and demo calibration context.</p>
+        <ul class="source-list">
+          <li>
+            <span class="source-name">UCI Stroke Prediction Dataset</span>
+            Kaggle (contributor: fedesoriano) — stroke prediction features including demographics, vitals, and history fields used for population-level pattern study.
+          </li>
+          <li>
+            <span class="source-name">BRFSS 2015 Health Dataset</span>
+            Kaggle (contributor: Prosper Chuks) — behavioral risk factor survey data including diabetes, hypertension, and related stroke risk covariates.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tool.html">Tool</a>
+            <a href="science.html">Science</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <p class="footer-note" style="margin-top: 1rem">
+            NeuroGuard is a research prototype built for the Congressional App Challenge. Not a medical device.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuroGuard — Early Vascular Stress Detection</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="NeuroGuard Home"><span class="logo-mark" aria-hidden="true"></span>NeuroGuard</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-page">Home</a></li>
+        <li><a href="tool.html" class="nav-page">Tool</a></li>
+        <li><a href="science.html" class="nav-page">Science</a></li>
+        <li><a href="about.html" class="nav-page">Our Story</a></li>
+        <li><a href="tool.html" class="btn-nav-cta">Run Analysis</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-inner fade-in">
+          <h1>What If You Could Detect a Stroke Before It Happens?</h1>
+          <p class="sub">
+            NeuroGuard uses physics-inspired cerebrovascular simulation to flag early vascular stress — before any symptom appears.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="tool.html">Run Your Analysis</a>
+            <a class="btn btn-secondary" href="#how-it-works">Learn How It Works</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem" class="section container counter-block fade-in">
+        <h2 class="section-title">The Problem</h2>
+        <p class="problem-stat">
+          <span id="statCounter" class="counter">0</span> million people die from stroke every year.<br />
+          <span class="text-muted" style="font-size: clamp(1.1rem, 2vw, 1.35rem); font-weight: 600">Most had no warning.</span>
+        </p>
+        <p class="section-lead mt-0">
+          Standard panels capture fragments of risk, but they rarely visualize how blood flow physics and metabolic stress interact inside the cerebral circulation — where strokes begin long before symptoms.
+        </p>
+      </section>
+
+      <section id="how-it-works" class="section container fade-in">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-lead">Four steps from routine labs to a single interpretable energy score.</p>
+        <div class="grid-4">
+          <article class="card card-glow step-card">
+            <div class="step-num">1</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 56 56" width="56" height="56">
+                <rect x="8" y="12" width="40" height="32" rx="6" fill="none" stroke="#3b82f6" stroke-width="2" />
+                <path d="M16 22h24M16 30h16M16 38h20" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Input blood biomarkers</h3>
+            <p>Cholesterol, blood pressure, glucose, homocysteine — the same markers you already get from a standard blood test.</p>
+          </article>
+          <article class="card card-glow step-card">
+            <div class="step-num">2</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 56 56" width="56" height="56">
+                <path d="M10 40 Q28 8 46 40" fill="none" stroke="#3b82f6" stroke-width="2.5" />
+                <circle cx="28" cy="22" r="6" fill="rgba(59,130,246,0.35)" stroke="#3b82f6" stroke-width="2" />
+                <path d="M18 36l4-4M26 32l4-4M34 36l4-4" stroke="#10b981" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+              </svg>
+            </div>
+            <h3>Physics-inspired simulation</h3>
+            <p>Cerebrovascular flow is modeled with fluid-dynamics principles adapted to your inputs — a digital stress test for cerebral perfusion.</p>
+          </article>
+          <article class="card card-glow step-card">
+            <div class="step-num">3</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 56 56" width="56" height="56">
+                <rect x="10" y="14" width="12" height="28" rx="2" fill="rgba(59,130,246,0.2)" stroke="#3b82f6" stroke-width="1.5" />
+                <rect x="22" y="10" width="12" height="32" rx="2" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5" />
+                <rect x="34" y="18" width="12" height="24" rx="2" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5" />
+              </svg>
+            </div>
+            <h3>Three output metrics</h3>
+            <p>Vascular Flow Efficiency, Neuronal Oxygen Coherence, and Inflammatory Stress Index — each mapped to 0–1 for quick comparison.</p>
+          </article>
+          <article class="card card-glow step-card">
+            <div class="step-num">4</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 56 56" width="56" height="56">
+                <circle cx="28" cy="28" r="18" fill="none" stroke="rgba(59,130,246,0.25)" stroke-width="4" />
+                <path
+                  d="M28 10 A18 18 0 1 1 27.99 10"
+                  fill="none"
+                  stroke="#3b82f6"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-dasharray="113"
+                  stroke-dashoffset="28"
+                />
+                <text x="28" y="32" text-anchor="middle" fill="#f9fafb" font-size="11" font-weight="700" font-family="Inter,sans-serif">CES</text>
+              </svg>
+            </div>
+            <h3>Cerebral Energy Score</h3>
+            <p>One composite score from 0 to 1, weighting flow, oxygen coherence, and inflammatory load into a single line of sight.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container fade-in">
+        <h2 class="section-title">Why It Matters</h2>
+        <p class="section-lead">The gap between “feeling fine” and catastrophic ischemia is often invisible until it is too late.</p>
+        <div class="grid-3">
+          <article class="card stat-card card-glow">
+            <h3>6M+</h3>
+            <p><strong style="color: var(--text)">Stroke deaths / year</strong> — a leading cause of mortality and disability worldwide.</p>
+          </article>
+          <article class="card stat-card card-glow">
+            <h3>80%</h3>
+            <p><strong style="color: var(--text)">Preventable</strong> with early detection and vascular risk management when signals are surfaced in time.</p>
+          </article>
+          <article class="card stat-card card-glow">
+            <h3>Gap</h3>
+            <p><strong style="color: var(--text)">Standard checkups</strong> often miss early vascular stress that does not yet read as a “red flag” on isolated thresholds.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tool.html">Tool</a>
+            <a href="science.html">Science</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <p class="footer-note" style="margin-top: 1rem">
+            NeuroGuard is a research prototype built for the Congressional App Challenge. Not a medical device.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

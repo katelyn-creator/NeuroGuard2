@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cerebral Energy Analysis — NeuroGuard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="NeuroGuard Home"><span class="logo-mark" aria-hidden="true"></span>NeuroGuard</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-page">Home</a></li>
+        <li><a href="tool.html" class="nav-page">Tool</a></li>
+        <li><a href="science.html" class="nav-page">Science</a></li>
+        <li><a href="about.html" class="nav-page">Our Story</a></li>
+        <li><a href="tool.html" class="btn-nav-cta">Run Analysis</a></li>
+      </ul>
+    </nav>
+
+    <main class="tool-page">
+      <div class="container tool-card card card-glow" id="toolCard">
+        <div class="tool-form-shell">
+        <div id="toolCardBody">
+          <h1>Cerebral Energy Analysis</h1>
+          <p class="tool-data-note">Based on analysis of 5,000+ real patient records</p>
+          <p class="tool-sub">Enter values from your last standard blood test</p>
+
+          <div class="demo-row">
+            <span>Demo Mode — load sample profiles</span>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem">
+              <button type="button" class="btn btn-outline" id="demoHealthy" style="padding: 0.5rem 1rem; font-size: 0.85rem">Healthy Profile</button>
+              <button type="button" class="btn btn-outline" id="demoRisk" style="padding: 0.5rem 1rem; font-size: 0.85rem">High-Risk Profile</button>
+            </div>
+          </div>
+
+          <form id="analysisForm">
+            <div class="form-group">
+              <label for="cholesterol">Total Cholesterol (mg/dL)</label>
+              <input type="number" id="cholesterol" name="cholesterol" required step="0.1" placeholder="e.g. 180 (normal range 125–200)" />
+              <p class="hint">Normal range: 125–200 mg/dL</p>
+            </div>
+            <div class="form-group">
+              <label for="systolic">Blood Pressure Systolic (mmHg)</label>
+              <input type="number" id="systolic" name="systolic" required step="1" placeholder="e.g. 118 (normal below 120)" />
+              <p class="hint">Normal: below 120 mmHg</p>
+            </div>
+            <div class="form-group">
+              <label for="diastolic">Blood Pressure Diastolic (mmHg)</label>
+              <input type="number" id="diastolic" name="diastolic" required step="1" placeholder="e.g. 76 (normal below 80)" />
+              <p class="hint">Normal: below 80 mmHg</p>
+            </div>
+            <div class="form-group">
+              <label for="glucose">Fasting Glucose (mg/dL)</label>
+              <input type="number" id="glucose" name="glucose" required step="0.1" placeholder="e.g. 92 (normal 70–100)" />
+              <p class="hint">Normal: 70–100 mg/dL</p>
+            </div>
+            <div class="form-group">
+              <label for="homocysteine">Homocysteine (μmol/L)</label>
+              <input type="number" id="homocysteine" name="homocysteine" required step="0.1" placeholder="e.g. 12 (normal below 15)" />
+              <p class="hint">Normal: below 15 μmol/L</p>
+            </div>
+            <div class="form-group">
+              <label for="age">Age (years)</label>
+              <input type="number" id="age" name="age" required min="18" max="120" step="1" placeholder="e.g. 45" />
+            </div>
+            <div class="form-group">
+              <label for="smoking">Smoking status</label>
+              <select id="smoking" name="smoking" required>
+                <option value="never">Never</option>
+                <option value="former">Former</option>
+                <option value="current">Current</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bmi">BMI</label>
+              <input type="number" id="bmi" name="bmi" required step="0.1" min="10" max="60" placeholder="e.g. 24.5" />
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Run Analysis</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="loading-overlay" id="loadingOverlay" aria-live="polite" aria-hidden="true">
+          <div class="scan-visual" aria-hidden="true">
+            <div class="scan-ring"></div>
+            <div class="scan-pulse"></div>
+            <div class="scan-brain">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <path
+                  d="M28 6c-6 0-11 3-13 8-2-1-4 0-5 2-1 2 0 4 1 5-3 3-4 7-3 11 1 3 4 6 8 7-1 2 0 5 2 6 2 1 4 0 5-1 2 4 6 6 11 6 5 0 9-2 11-6 1 1 3 2 5 1 2-1 3-4 2-6 4-1 7-4 8-7 1-4 0-8-3-11 1-1 2-3 1-5-1-2-3-3-5-2-2-5-7-8-13-8Z"
+                  stroke="#3b82f6"
+                  stroke-width="1.8"
+                  fill="rgba(59,130,246,0.12)"
+                />
+                <path d="M20 26h4M32 26h4M24 34c2 2 6 2 8 0" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+          <p class="loading-text">Simulating cerebrovascular energy dynamics…</p>
+        </div>
+        </div>
+
+        <section class="results-section" id="resultsSection" aria-label="Analysis results">
+          <h2 class="section-title" style="font-size: 1.35rem; text-align: center; margin-bottom: 1.5rem">Results</h2>
+          <div class="gauges-grid">
+            <div class="gauge-card card" style="padding: 1rem">
+              <h3>Vascular Flow Efficiency</h3>
+              <div class="gauge-svg-wrap">
+                <svg viewBox="0 0 120 72" width="160" height="96" aria-hidden="true">
+                  <path
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="rgba(249,250,251,0.1)"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    id="gaugeArcVfe"
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="#10b981"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="gauge-value" id="vfeValue">0.00</div>
+              <p class="gauge-explain">
+                How efficiently modeled blood moves through the cerebral tree given pressure and lipid-driven resistance. Higher is better in this demo.
+              </p>
+            </div>
+            <div class="gauge-card card" style="padding: 1rem">
+              <h3>Neuronal Oxygen Coherence</h3>
+              <div class="gauge-svg-wrap">
+                <svg viewBox="0 0 120 72" width="160" height="96" aria-hidden="true">
+                  <path
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="rgba(249,250,251,0.1)"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    id="gaugeArcNoc"
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="#10b981"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="gauge-value" id="nocValue">0.00</div>
+              <p class="gauge-explain">
+                A coherence readout for how stable oxygen delivery appears under glucose and homocysteine stress in this simplified model.
+              </p>
+            </div>
+            <div class="gauge-card card" style="padding: 1rem">
+              <h3>Inflammatory Stress Index</h3>
+              <div class="gauge-svg-wrap">
+                <svg viewBox="0 0 120 72" width="160" height="96" aria-hidden="true">
+                  <path
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="rgba(249,250,251,0.1)"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    id="gaugeArcIsi"
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="#10b981"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="gauge-value" id="isiValue">0.00</div>
+              <p class="gauge-explain">
+                Modeled inflammatory load from homocysteine and BMI. Lower is better here — high values tint the composite score downward.
+              </p>
+            </div>
+          </div>
+
+          <div class="score-hero">
+            <div class="label">Cerebral Energy Score</div>
+            <div class="big-score" id="cesDisplay">0.00</div>
+            <p class="text-muted mb-0" style="font-size: 0.85rem; margin-top: 0.75rem">Weighted blend of flow, oxygen coherence, and inverse inflammatory stress (0–1).</p>
+          </div>
+
+          <div class="risk-card" id="riskCard">
+            <h3 id="riskTitle">—</h3>
+            <p id="riskBody">—</p>
+          </div>
+
+          <p class="disclaimer-box">
+            NeuroGuard is a research tool and does not constitute medical advice. Consult your physician.
+          </p>
+
+          <div style="text-align: center">
+            <button type="button" class="btn btn-secondary" id="downloadReport">Download Report</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tool.html">Tool</a>
+            <a href="science.html">Science</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <p class="footer-note" style="margin-top: 1rem">
+            NeuroGuard is a research prototype built for the Congressional App Challenge. Not a medical device.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/tool.js"></script>
+  </body>
+</html>

@@ -1,0 +1,2191 @@
+
+
+###FILE:index.html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuroGuard — Early Vascular Stress Detection</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="NeuroGuard Home"><span class="logo-mark" aria-hidden="true"></span>NeuroGuard</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-page">Home</a></li>
+        <li><a href="tool.html" class="nav-page">Tool</a></li>
+        <li><a href="science.html" class="nav-page">Science</a></li>
+        <li><a href="about.html" class="nav-page">Our Story</a></li>
+        <li><a href="tool.html" class="btn-nav-cta">Run Analysis</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-inner fade-in">
+          <h1>What If You Could Detect a Stroke Before It Happens?</h1>
+          <p class="sub">
+            NeuroGuard uses physics-inspired cerebrovascular simulation to flag early vascular stress — before any symptom appears.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="tool.html">Run Your Analysis</a>
+            <a class="btn btn-secondary" href="#how-it-works">Learn How It Works</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem" class="section container counter-block fade-in">
+        <h2 class="section-title">The Problem</h2>
+        <p class="problem-stat">
+          <span id="statCounter" class="counter">0</span> million people die from stroke every year.<br />
+          <span class="text-muted" style="font-size: clamp(1.1rem, 2vw, 1.35rem); font-weight: 600">Most had no warning.</span>
+        </p>
+        <p class="section-lead mt-0">
+          Standard panels capture fragments of risk, but they rarely visualize how blood flow physics and metabolic stress interact inside the cerebral circulation — where strokes begin long before symptoms.
+        </p>
+      </section>
+
+      <section id="how-it-works" class="section container fade-in">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-lead">Four steps from routine labs to a single interpretable energy score.</p>
+        <div class="grid-4">
+          <article class="card card-glow step-card">
+            <div class="step-num">1</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 56 56" width="56" height="56">
+                <rect x="8" y="12" width="40" height="32" rx="6" fill="none" stroke="#3b82f6" stroke-width="2" />
+                <path d="M16 22h24M16 30h16M16 38h20" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Input blood biomarkers</h3>
+            <p>Cholesterol, blood pressure, glucose, homocysteine — the same markers you already get from a standard blood test.</p>
+          </article>
+          <article class="card card-glow step-card">
+            <div class="step-num">2</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 56 56" width="56" height="56">
+                <path d="M10 40 Q28 8 46 40" fill="none" stroke="#3b82f6" stroke-width="2.5" />
+                <circle cx="28" cy="22" r="6" fill="rgba(59,130,246,0.35)" stroke="#3b82f6" stroke-width="2" />
+                <path d="M18 36l4-4M26 32l4-4M34 36l4-4" stroke="#10b981" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+              </svg>
+            </div>
+            <h3>Physics-inspired simulation</h3>
+            <p>Cerebrovascular flow is modeled with fluid-dynamics principles adapted to your inputs — a digital stress test for cerebral perfusion.</p>
+          </article>
+          <article class="card card-glow step-card">
+            <div class="step-num">3</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 56 56" width="56" height="56">
+                <rect x="10" y="14" width="12" height="28" rx="2" fill="rgba(59,130,246,0.2)" stroke="#3b82f6" stroke-width="1.5" />
+                <rect x="22" y="10" width="12" height="32" rx="2" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5" />
+                <rect x="34" y="18" width="12" height="24" rx="2" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5" />
+              </svg>
+            </div>
+            <h3>Three output metrics</h3>
+            <p>Vascular Flow Efficiency, Neuronal Oxygen Coherence, and Inflammatory Stress Index — each mapped to 0–1 for quick comparison.</p>
+          </article>
+          <article class="card card-glow step-card">
+            <div class="step-num">4</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 56 56" width="56" height="56">
+                <circle cx="28" cy="28" r="18" fill="none" stroke="rgba(59,130,246,0.25)" stroke-width="4" />
+                <path
+                  d="M28 10 A18 18 0 1 1 27.99 10"
+                  fill="none"
+                  stroke="#3b82f6"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-dasharray="113"
+                  stroke-dashoffset="28"
+                />
+                <text x="28" y="32" text-anchor="middle" fill="#f9fafb" font-size="11" font-weight="700" font-family="Inter,sans-serif">CES</text>
+              </svg>
+            </div>
+            <h3>Cerebral Energy Score</h3>
+            <p>One composite score from 0 to 1, weighting flow, oxygen coherence, and inflammatory load into a single line of sight.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container fade-in">
+        <h2 class="section-title">Why It Matters</h2>
+        <p class="section-lead">The gap between “feeling fine” and catastrophic ischemia is often invisible until it is too late.</p>
+        <div class="grid-3">
+          <article class="card stat-card card-glow">
+            <h3>6M+</h3>
+            <p><strong style="color: var(--text)">Stroke deaths / year</strong> — a leading cause of mortality and disability worldwide.</p>
+          </article>
+          <article class="card stat-card card-glow">
+            <h3>80%</h3>
+            <p><strong style="color: var(--text)">Preventable</strong> with early detection and vascular risk management when signals are surfaced in time.</p>
+          </article>
+          <article class="card stat-card card-glow">
+            <h3>Gap</h3>
+            <p><strong style="color: var(--text)">Standard checkups</strong> often miss early vascular stress that does not yet read as a “red flag” on isolated thresholds.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tool.html">Tool</a>
+            <a href="science.html">Science</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <p class="footer-note" style="margin-top: 1rem">
+            NeuroGuard is a research prototype built for the Congressional App Challenge. Not a medical device.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
+
+###FILE:tool.html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cerebral Energy Analysis — NeuroGuard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="NeuroGuard Home"><span class="logo-mark" aria-hidden="true"></span>NeuroGuard</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-page">Home</a></li>
+        <li><a href="tool.html" class="nav-page">Tool</a></li>
+        <li><a href="science.html" class="nav-page">Science</a></li>
+        <li><a href="about.html" class="nav-page">Our Story</a></li>
+        <li><a href="tool.html" class="btn-nav-cta">Run Analysis</a></li>
+      </ul>
+    </nav>
+
+    <main class="tool-page">
+      <div class="container tool-card card card-glow" id="toolCard">
+        <div class="tool-form-shell">
+        <div id="toolCardBody">
+          <h1>Cerebral Energy Analysis</h1>
+          <p class="tool-data-note">Based on analysis of 5,000+ real patient records</p>
+          <p class="tool-sub">Enter values from your last standard blood test</p>
+
+          <div class="demo-row">
+            <span>Demo Mode — load sample profiles</span>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem">
+              <button type="button" class="btn btn-outline" id="demoHealthy" style="padding: 0.5rem 1rem; font-size: 0.85rem">Healthy Profile</button>
+              <button type="button" class="btn btn-outline" id="demoRisk" style="padding: 0.5rem 1rem; font-size: 0.85rem">High-Risk Profile</button>
+            </div>
+          </div>
+
+          <form id="analysisForm">
+            <div class="form-group">
+              <label for="cholesterol">Total Cholesterol (mg/dL)</label>
+              <input type="number" id="cholesterol" name="cholesterol" required step="0.1" placeholder="e.g. 180 (normal range 125–200)" />
+              <p class="hint">Normal range: 125–200 mg/dL</p>
+            </div>
+            <div class="form-group">
+              <label for="systolic">Blood Pressure Systolic (mmHg)</label>
+              <input type="number" id="systolic" name="systolic" required step="1" placeholder="e.g. 118 (normal below 120)" />
+              <p class="hint">Normal: below 120 mmHg</p>
+            </div>
+            <div class="form-group">
+              <label for="diastolic">Blood Pressure Diastolic (mmHg)</label>
+              <input type="number" id="diastolic" name="diastolic" required step="1" placeholder="e.g. 76 (normal below 80)" />
+              <p class="hint">Normal: below 80 mmHg</p>
+            </div>
+            <div class="form-group">
+              <label for="glucose">Fasting Glucose (mg/dL)</label>
+              <input type="number" id="glucose" name="glucose" required step="0.1" placeholder="e.g. 92 (normal 70–100)" />
+              <p class="hint">Normal: 70–100 mg/dL</p>
+            </div>
+            <div class="form-group">
+              <label for="homocysteine">Homocysteine (μmol/L)</label>
+              <input type="number" id="homocysteine" name="homocysteine" required step="0.1" placeholder="e.g. 12 (normal below 15)" />
+              <p class="hint">Normal: below 15 μmol/L</p>
+            </div>
+            <div class="form-group">
+              <label for="age">Age (years)</label>
+              <input type="number" id="age" name="age" required min="18" max="120" step="1" placeholder="e.g. 45" />
+            </div>
+            <div class="form-group">
+              <label for="smoking">Smoking status</label>
+              <select id="smoking" name="smoking" required>
+                <option value="never">Never</option>
+                <option value="former">Former</option>
+                <option value="current">Current</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bmi">BMI</label>
+              <input type="number" id="bmi" name="bmi" required step="0.1" min="10" max="60" placeholder="e.g. 24.5" />
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Run Analysis</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="loading-overlay" id="loadingOverlay" aria-live="polite" aria-hidden="true">
+          <div class="scan-visual" aria-hidden="true">
+            <div class="scan-ring"></div>
+            <div class="scan-pulse"></div>
+            <div class="scan-brain">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <path
+                  d="M28 6c-6 0-11 3-13 8-2-1-4 0-5 2-1 2 0 4 1 5-3 3-4 7-3 11 1 3 4 6 8 7-1 2 0 5 2 6 2 1 4 0 5-1 2 4 6 6 11 6 5 0 9-2 11-6 1 1 3 2 5 1 2-1 3-4 2-6 4-1 7-4 8-7 1-4 0-8-3-11 1-1 2-3 1-5-1-2-3-3-5-2-2-5-7-8-13-8Z"
+                  stroke="#3b82f6"
+                  stroke-width="1.8"
+                  fill="rgba(59,130,246,0.12)"
+                />
+                <path d="M20 26h4M32 26h4M24 34c2 2 6 2 8 0" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+          <p class="loading-text">Simulating cerebrovascular energy dynamics…</p>
+        </div>
+        </div>
+
+        <section class="results-section" id="resultsSection" aria-label="Analysis results">
+          <h2 class="section-title" style="font-size: 1.35rem; text-align: center; margin-bottom: 1.5rem">Results</h2>
+          <div class="gauges-grid">
+            <div class="gauge-card card" style="padding: 1rem">
+              <h3>Vascular Flow Efficiency</h3>
+              <div class="gauge-svg-wrap">
+                <svg viewBox="0 0 120 72" width="160" height="96" aria-hidden="true">
+                  <path
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="rgba(249,250,251,0.1)"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    id="gaugeArcVfe"
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="#10b981"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="gauge-value" id="vfeValue">0.00</div>
+              <p class="gauge-explain">
+                How efficiently modeled blood moves through the cerebral tree given pressure and lipid-driven resistance. Higher is better in this demo.
+              </p>
+            </div>
+            <div class="gauge-card card" style="padding: 1rem">
+              <h3>Neuronal Oxygen Coherence</h3>
+              <div class="gauge-svg-wrap">
+                <svg viewBox="0 0 120 72" width="160" height="96" aria-hidden="true">
+                  <path
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="rgba(249,250,251,0.1)"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    id="gaugeArcNoc"
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="#10b981"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="gauge-value" id="nocValue">0.00</div>
+              <p class="gauge-explain">
+                A coherence readout for how stable oxygen delivery appears under glucose and homocysteine stress in this simplified model.
+              </p>
+            </div>
+            <div class="gauge-card card" style="padding: 1rem">
+              <h3>Inflammatory Stress Index</h3>
+              <div class="gauge-svg-wrap">
+                <svg viewBox="0 0 120 72" width="160" height="96" aria-hidden="true">
+                  <path
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="rgba(249,250,251,0.1)"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    id="gaugeArcIsi"
+                    d="M 12 60 A 48 48 0 0 0 108 60"
+                    fill="none"
+                    stroke="#10b981"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="gauge-value" id="isiValue">0.00</div>
+              <p class="gauge-explain">
+                Modeled inflammatory load from homocysteine and BMI. Lower is better here — high values tint the composite score downward.
+              </p>
+            </div>
+          </div>
+
+          <div class="score-hero">
+            <div class="label">Cerebral Energy Score</div>
+            <div class="big-score" id="cesDisplay">0.00</div>
+            <p class="text-muted mb-0" style="font-size: 0.85rem; margin-top: 0.75rem">Weighted blend of flow, oxygen coherence, and inverse inflammatory stress (0–1).</p>
+          </div>
+
+          <div class="risk-card" id="riskCard">
+            <h3 id="riskTitle">—</h3>
+            <p id="riskBody">—</p>
+          </div>
+
+          <p class="disclaimer-box">
+            NeuroGuard is a research tool and does not constitute medical advice. Consult your physician.
+          </p>
+
+          <div style="text-align: center">
+            <button type="button" class="btn btn-secondary" id="downloadReport">Download Report</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tool.html">Tool</a>
+            <a href="science.html">Science</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <p class="footer-note" style="margin-top: 1rem">
+            NeuroGuard is a research prototype built for the Congressional App Challenge. Not a medical device.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/tool.js"></script>
+  </body>
+</html>
+
+
+###FILE:about.html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Story — NeuroGuard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="NeuroGuard Home"><span class="logo-mark" aria-hidden="true"></span>NeuroGuard</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-page">Home</a></li>
+        <li><a href="tool.html" class="nav-page">Tool</a></li>
+        <li><a href="science.html" class="nav-page">Science</a></li>
+        <li><a href="about.html" class="nav-page">Our Story</a></li>
+        <li><a href="tool.html" class="btn-nav-cta">Run Analysis</a></li>
+      </ul>
+    </nav>
+
+    <header class="page-header fade-in">
+      <h1>Our Story</h1>
+      <p>Why NeuroGuard exists — and what we are trying to prove with physics-first thinking.</p>
+    </header>
+
+    <main class="container section" style="padding-top: 0">
+      <blockquote class="story-pullquote fade-in">
+        <p>
+          My relative was a doctor. They ate well, exercised, had regular checkups — they knew more about health than most people ever will. And they died from a sudden stroke last year with no warning. Not one test, not one checkup, caught what was coming. If our medical system couldn't protect someone who lived inside it, something is fundamentally broken. I built NeuroGuard because every standard checkup is already collecting the data we need — we just haven't been asking the right questions of it.
+        </p>
+      </blockquote>
+
+      <section class="fade-in" style="margin-bottom: 3rem">
+        <h2 class="section-title">The Science</h2>
+        <div class="card card-glow" style="padding: 1.75rem">
+          <h3 style="margin-top: 0; color: var(--accent); font-size: 1.05rem">What cerebrovascular simulation means</h3>
+          <p class="text-muted">
+            In plain English: we translate the numbers on your lab report into a simplified digital model of how blood might move, mix, and deliver oxygen inside the brain’s vascular network. It is not a scan of your arteries — it is a structured thought experiment grounded in flow physics, designed to surface <em>patterns</em> of stress earlier than single-threshold alerts.
+          </p>
+          <h3 style="color: var(--accent); font-size: 1.05rem">Poiseuille’s law and your vessels</h3>
+          <p class="text-muted">
+            Poiseuille’s law relates pressure, vessel radius, length, and fluid viscosity to volumetric flow. Arteries are not rigid glass tubes, but the same intuition applies: small changes in effective radius or upstream pressure can disproportionately change perfusion. NeuroGuard uses that intuition as scaffolding — not as a literal claim about your anatomy.
+          </p>
+          <h3 style="color: var(--accent); font-size: 1.05rem">Why standard checkups miss early stroke risk</h3>
+          <p class="text-muted">
+            Checkups often optimize for binary flags: “above range / below range.” Early vascular stress can sit in a gray zone where each marker is only mildly off — yet combined hemodynamic and metabolic effects are not benign. A composite, flow-aware view is one way to make that gray zone visible in a teaching prototype.
+          </p>
+          <h3 style="color: var(--accent); font-size: 1.05rem">What the three metrics measure</h3>
+          <p class="text-muted mb-0">
+            <strong style="color: var(--text)">Vascular Flow Efficiency</strong> summarizes modeled resistance from pressure and cholesterol drivers.
+            <strong style="color: var(--text)">Neuronal Oxygen Coherence</strong> summarizes modeled stability of oxygen delivery under glucose and homocysteine stress.
+            <strong style="color: var(--text)">Inflammatory Stress Index</strong> summarizes modeled inflammatory load from homocysteine and BMI. Together they feed the <strong style="color: var(--text)">Cerebral Energy Score</strong>.
+          </p>
+        </div>
+      </section>
+
+      <section class="fade-in" style="margin-bottom: 3rem">
+        <h2 class="section-title">What Makes NeuroGuard Different</h2>
+        <p class="section-lead">Traditional risk engines ask different questions than a flow-first simulator.</p>
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Traditional Risk Assessment</th>
+                <th>NeuroGuard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Isolated thresholds on individual labs</td>
+                <td>Combined hemodynamic + metabolic stress pathways</td>
+              </tr>
+              <tr>
+                <td>Static scoring tables</td>
+                <td>Physics-inspired flow framing (Poiseuille-style intuition)</td>
+              </tr>
+              <tr>
+                <td>Binary “normal / abnormal” framing</td>
+                <td>Continuous 0–1 metrics and a single energy score</td>
+              </tr>
+              <tr>
+                <td>Little interpretability for patients</td>
+                <td>Plain-language layer under each modeled output</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="fade-in">
+        <h2 class="section-title">Team</h2>
+        <p class="section-lead">Built for the Congressional App Challenge — placeholder for your name, school, and mentors.</p>
+        <div class="card card-glow team-card">
+          <div class="team-avatar" aria-hidden="true"></div>
+          <div>
+            <h3 style="margin: 0 0 0.35rem; font-size: 1.15rem">Creator / Lead</h3>
+            <p class="text-muted" style="margin: 0">
+              Add your bio, role, and contact. This card uses abstract geometry — no stock photography — to keep the focus on the science narrative.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tool.html">Tool</a>
+            <a href="science.html">Science</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <p class="footer-note" style="margin-top: 1rem">
+            NeuroGuard is a research prototype built for the Congressional App Challenge. Not a medical device.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
+
+###FILE:science.html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Science — NeuroGuard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="NeuroGuard Home"><span class="logo-mark" aria-hidden="true"></span>NeuroGuard</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-page">Home</a></li>
+        <li><a href="tool.html" class="nav-page">Tool</a></li>
+        <li><a href="science.html" class="nav-page">Science</a></li>
+        <li><a href="about.html" class="nav-page">Our Story</a></li>
+        <li><a href="tool.html" class="btn-nav-cta">Run Analysis</a></li>
+      </ul>
+    </nav>
+
+    <header class="page-header fade-in">
+      <h1>The Science</h1>
+      <p>How the NeuroGuard demo engine thinks about cerebral blood flow, metrics, and the gap in today’s stroke detection pipeline.</p>
+    </header>
+
+    <main class="container section" style="padding-top: 0">
+      <section class="science-block fade-in">
+        <h2 class="section-title">Simulation Engine</h2>
+        <p class="section-lead">
+          NeuroGuard’s public demo does not run a full Navier–Stokes solver in the browser. Instead, it uses transparent weighted formulas inspired by vascular resistance and metabolic stress — a <em>computable narrative</em> that mirrors how physicists think about flow networks. The full research vision is to couple biomarkers to higher-fidelity models; this prototype keeps math legible for judges, teachers, and patients.
+        </p>
+      </section>
+
+      <section class="science-block fade-in">
+        <h2 class="section-title">Why Blood Flow Physics?</h2>
+        <p class="text-muted">
+          Poiseuille’s law states that for laminar flow in a cylindrical tube, flow rate scales with the fourth power of radius and inversely with length and viscosity — <code style="color: var(--accent)">Q ∝ ΔP · r⁴</code>. Clinically, that nonlinearity is why small vascular changes can matter disproportionately. The animation below is a stylized vessel with parabolic flow lines — an educational metaphor, not patient-specific imaging.
+        </p>
+        <div class="diagram-box">
+          <svg class="poiseuille-svg" viewBox="0 0 400 200" role="img" aria-labelledby="poisTitle poisDesc">
+            <title id="poisTitle">Poiseuille-style flow through a vessel</title>
+            <desc id="poisDesc">A tube narrows in the center; animated streamlines suggest faster flow in the wide sections and resistance in the narrow section.</desc>
+            <defs>
+              <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1f2937" />
+                <stop offset="100%" stop-color="#0a0f1e" />
+              </linearGradient>
+              <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.1" />
+                <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.55" />
+                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.1" />
+              </linearGradient>
+            </defs>
+            <rect width="400" height="200" fill="rgba(59,130,246,0.04)" rx="12" />
+            <path
+              id="vesselOuter"
+              d="M 30 100 L 120 100 Q 200 40 280 100 L 370 100"
+              fill="none"
+              stroke="url(#wallGrad)"
+              stroke-width="36"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              opacity="0.9"
+            />
+            <path d="M 30 100 L 120 100 Q 200 40 280 100 L 370 100" fill="none" stroke="#3b82f6" stroke-width="2" stroke-opacity="0.35" />
+            <path class="flow-line" d="M 40 92 C 100 70 140 130 200 100" />
+            <path class="flow-line" d="M 40 108 C 110 130 150 70 200 100" style="animation-delay: 0.15s" />
+            <path class="flow-line" d="M 200 100 C 250 70 300 130 360 92" />
+            <path class="flow-line" d="M 200 100 C 260 130 310 70 360 108" style="animation-delay: 0.2s" />
+            <circle cx="200" cy="100" r="10" fill="rgba(59,130,246,0.25)" stroke="#3b82f6" stroke-width="2">
+              <animate attributeName="r" values="8;14;8" dur="2.2s" repeatCount="indefinite" />
+              <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2.2s" repeatCount="indefinite" />
+            </circle>
+            <text x="24" y="26" fill="#9ca3af" font-size="11" font-family="Inter, sans-serif">ΔP drives Q</text>
+            <text x="260" y="26" fill="#9ca3af" font-size="11" font-family="Inter, sans-serif">r⁴ sensitivity (conceptual)</text>
+          </svg>
+        </div>
+      </section>
+
+      <section class="science-block fade-in">
+        <h2 class="section-title">The Three Metrics</h2>
+        <div class="grid-3">
+          <article class="card card-glow">
+            <h3 style="margin-top: 0; color: var(--accent); font-size: 1rem">Vascular Flow Efficiency</h3>
+            <svg viewBox="0 0 200 80" width="100%" height="80" aria-hidden="true">
+              <path d="M10 60 L190 60" stroke="#374151" stroke-width="4" stroke-linecap="round" />
+              <path d="M10 60 L150 60" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" />
+              <polygon points="150,60 140,54 140,66" fill="#3b82f6" />
+              <rect x="70" y="20" width="60" height="22" rx="6" fill="rgba(59,130,246,0.15)" stroke="#3b82f6" stroke-width="1" />
+              <text x="100" y="35" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="Inter,sans-serif">Resistance</text>
+            </svg>
+            <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0">
+              Encodes how modeled perfusion responds to systolic pressure and cholesterol — proxies for vessel compliance and lipid-driven impedance in this demo.
+            </p>
+          </article>
+          <article class="card card-glow">
+            <h3 style="margin-top: 0; color: var(--accent); font-size: 1rem">Neuronal Oxygen Coherence</h3>
+            <svg viewBox="0 0 200 80" width="100%" height="80" aria-hidden="true">
+              <path d="M20 50 Q60 20 100 50 T180 50" fill="none" stroke="#374151" stroke-width="3" />
+              <path d="M20 50 Q60 20 100 50 T180 50" fill="none" stroke="#10b981" stroke-width="3" stroke-dasharray="6 6">
+                <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="1.5s" repeatCount="indefinite" />
+              </path>
+              <circle cx="100" cy="50" r="6" fill="rgba(16,185,129,0.3)" stroke="#10b981" stroke-width="2" />
+            </svg>
+            <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0">
+              Summarizes metabolic perturbations (glucose, homocysteine) that can destabilize oxygen delivery dynamics at the microvascular level — simplified to a single interpretable curve.
+            </p>
+          </article>
+          <article class="card card-glow">
+            <h3 style="margin-top: 0; color: var(--accent); font-size: 1rem">Inflammatory Stress Index</h3>
+            <svg viewBox="0 0 200 80" width="100%" height="80" aria-hidden="true">
+              <rect x="30" y="25" width="140" height="30" rx="8" fill="rgba(239,68,68,0.08)" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 4" />
+              <path d="M45 40 H155" stroke="#ef4444" stroke-width="3" stroke-linecap="round" opacity="0.6">
+                <animate attributeName="opacity" values="0.3;0.9;0.3" dur="1.8s" repeatCount="indefinite" />
+              </path>
+            </svg>
+            <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 0">
+              A compact index of modeled inflammatory tone from homocysteine and BMI. Higher values pull the composite cerebral energy score downward in the demo weighting.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="science-block fade-in">
+        <h2 class="section-title">The Cerebral Energy Score</h2>
+        <p class="text-muted">The demo composes three modeled channels into one 0–1 score — weighted toward flow and coherence, with a corrective term from inflammatory stress.</p>
+        <div class="diagram-box formula-visual" aria-label="Weighted formula">
+          <span class="formula-box">0.4 × VFE</span>
+          <span>+</span>
+          <span class="formula-box">0.4 × NOC</span>
+          <span>+</span>
+          <span class="formula-box">0.2 × (1 − ISI)</span>
+          <span>=</span>
+          <span class="formula-box" style="border-color: rgba(16, 185, 129, 0.45)">CES</span>
+        </div>
+        <p class="text-muted" style="font-size: 0.88rem">
+          VFE = Vascular Flow Efficiency, NOC = Neuronal Oxygen Coherence, ISI = Inflammatory Stress Index, CES = Cerebral Energy Score. Values are clamped to [0, 1] in the tool.
+        </p>
+      </section>
+
+      <section class="science-block fade-in">
+        <h2 class="section-title">What Exists Today vs NeuroGuard</h2>
+        <p class="section-lead">A simplified timeline of the stroke-detection gap this project is aimed at — not a regulatory positioning.</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h4>Clinical standards</h4>
+            <p>Framingham-style factors, ASCVD calculators, and episodic blood pressure checks — powerful population tools, but not continuous flow simulators for individual cerebral perfusion.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>Imaging when symptoms appear</h4>
+            <p>MRI/CT and angiography excel after an event or high suspicion, yet are not deployed as daily screening for asymptomatic micro-stress.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>The gap</h4>
+            <p>Early hemodynamic and metabolic coupling can evolve quietly while labs still look “mostly fine.” NeuroGuard explores a patient-legible bridge concept.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>NeuroGuard prototype</h4>
+            <p class="mb-0">A transparent, browser-based teaching model that visualizes composite stress — explicitly labeled as research, not diagnosis.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="science-block fade-in citations">
+        <h2 class="section-title" style="font-size: 1.25rem">References (placeholders)</h2>
+        <ol>
+          <li>[1] Framingham Heart Study — foundational longitudinal cardiovascular and stroke risk epidemiology.</li>
+          <li>[2] WHO Stroke Report 2023 — global mortality, morbidity, and prevention framing.</li>
+          <li>[3] Replace with peer-reviewed sources you personally cite in your write-up (DOI links encouraged).</li>
+        </ol>
+      </section>
+
+      <section class="science-block fade-in data-sources" aria-labelledby="data-sources-heading">
+        <h2 class="section-title" id="data-sources-heading">Data Sources</h2>
+        <p class="section-lead">Real-world datasets informing NeuroGuard’s research direction and demo calibration context.</p>
+        <ul class="source-list">
+          <li>
+            <span class="source-name">UCI Stroke Prediction Dataset</span>
+            Kaggle (contributor: fedesoriano) — stroke prediction features including demographics, vitals, and history fields used for population-level pattern study.
+          </li>
+          <li>
+            <span class="source-name">BRFSS 2015 Health Dataset</span>
+            Kaggle (contributor: Prosper Chuks) — behavioral risk factor survey data including diabetes, hypertension, and related stroke risk covariates.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tool.html">Tool</a>
+            <a href="science.html">Science</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <p class="footer-note" style="margin-top: 1rem">
+            NeuroGuard is a research prototype built for the Congressional App Challenge. Not a medical device.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
+
+###FILE:css/styles.css
+/* NeuroGuard — global styles */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --bg: #0a0f1e;
+  --card: #111827;
+  --accent: #3b82f6;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --text: #f9fafb;
+  --muted: #9ca3af;
+  --glow: rgba(59, 130, 246, 0.35);
+  --radius: 12px;
+  --radius-lg: 16px;
+  --nav-h: 72px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+
+body.page-ready {
+  opacity: 1;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-h);
+  padding: 0 1.25rem;
+  background: rgba(10, 15, 30, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-mark {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--glow);
+}
+
+.logo:hover {
+  text-decoration: none;
+  color: var(--accent);
+}
+
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  color: var(--text);
+  padding: 0.5rem 0.65rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.nav-links li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  display: inline-block;
+  padding: 0.5rem 0.85rem;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--text);
+  background: rgba(59, 130, 246, 0.08);
+  text-decoration: none;
+}
+
+.nav-links a.active {
+  color: var(--accent);
+  background: rgba(59, 130, 246, 0.12);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.12);
+}
+
+.btn-nav-cta {
+  margin-left: 0.5rem;
+  padding: 0.55rem 1rem !important;
+  background: linear-gradient(135deg, var(--accent), #2563eb) !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 0 24px var(--glow) !important;
+}
+
+.btn-nav-cta:hover {
+  filter: brightness(1.08);
+  color: #fff !important;
+}
+
+.btn-nav-cta.active {
+  color: #fff !important;
+  outline: 2px solid rgba(255, 255, 255, 0.35);
+}
+
+@media (max-width: 900px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: fixed;
+    inset: var(--nav-h) 0 auto 0;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+    gap: 0.35rem;
+    background: rgba(10, 15, 30, 0.97);
+    border-bottom: 1px solid rgba(59, 130, 246, 0.2);
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-links a {
+    padding: 0.75rem 1rem;
+  }
+
+  .btn-nav-cta {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+/* ---------- Layout ---------- */
+.container {
+  width: min(1120px, 100% - 2rem);
+  margin-inline: auto;
+}
+
+.section {
+  padding: clamp(3rem, 6vw, 5rem) 0;
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.5rem;
+}
+
+.section-lead {
+  color: var(--muted);
+  max-width: 640px;
+  margin: 0 0 2rem;
+  font-size: 1.05rem;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: calc(100vh - var(--nav-h));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 140%;
+  height: 60%;
+  top: -20%;
+  left: -20%;
+  background: radial-gradient(ellipse at 50% 0%, rgba(59, 130, 246, 0.18), transparent 55%);
+  pointer-events: none;
+}
+
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(59, 130, 246, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, black, transparent);
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin: 0 0 1.25rem;
+  text-shadow: 0 0 40px rgba(59, 130, 246, 0.2);
+}
+
+.hero .sub {
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  max-width: 720px;
+  margin: 0 auto 2rem;
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+  text-decoration: none;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), #2563eb);
+  color: #fff;
+  box-shadow: 0 0 28px var(--glow);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid rgba(59, 130, 246, 0.45);
+}
+
+.btn-secondary:hover {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--text);
+}
+
+/* ---------- Cards & grids ---------- */
+.card {
+  background: var(--card);
+  border: 1px solid rgba(59, 130, 246, 0.12);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+
+.card-glow {
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.15), 0 8px 40px rgba(59, 130, 246, 0.08);
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  margin: 0 0 0.35rem;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.stat-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Problem section */
+.problem-stat {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.problem-stat .counter {
+  color: var(--accent);
+  text-shadow: 0 0 24px var(--glow);
+}
+
+/* Steps */
+.step-card {
+  text-align: center;
+  padding: 1.75rem 1.25rem;
+}
+
+.step-num {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 1rem;
+  border-radius: 12px;
+  background: rgba(59, 130, 246, 0.15);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: var(--accent);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.15);
+}
+
+.step-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.step-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.step-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1rem;
+}
+
+/* Pull quote (generic) */
+.pull-quote {
+  font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--text);
+  border-left: 4px solid var(--accent);
+  padding: 1.25rem 1.5rem;
+  margin: 0 0 2.5rem;
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.1), transparent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  box-shadow: inset 0 0 40px rgba(59, 130, 246, 0.05);
+}
+
+/* Our Story — emotional centerpiece */
+.story-pullquote {
+  margin: clamp(2.5rem, 6vw, 4rem) 0 clamp(3rem, 7vw, 5rem);
+  padding: clamp(1.75rem, 4vw, 2.75rem) clamp(1.25rem, 3vw, 2.25rem) clamp(1.75rem, 4vw, 2.75rem) clamp(1.35rem, 3vw, 2rem);
+  border: none;
+  border-left: 6px solid var(--accent);
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  background: linear-gradient(100deg, rgba(59, 130, 246, 0.14), rgba(59, 130, 246, 0.03) 45%, transparent 85%);
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.12), inset 0 0 60px rgba(59, 130, 246, 0.06), 0 24px 48px rgba(0, 0, 0, 0.35);
+  color: #f9fafb;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: clamp(1.35rem, 2.85vw, 1.95rem);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.65;
+  letter-spacing: -0.01em;
+  max-width: 920px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.story-pullquote p {
+  margin: 0;
+}
+
+/* Tool page — dataset subtitle */
+.tool-data-note {
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: -0.75rem 0 1.75rem;
+}
+
+/* Science — data sources */
+.data-sources {
+  padding-top: 0.5rem;
+}
+
+.data-sources .source-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.data-sources .source-list li {
+  position: relative;
+  padding: 1rem 1rem 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  background: var(--card);
+  border: 1px solid rgba(59, 130, 246, 0.15);
+  border-radius: var(--radius);
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.data-sources .source-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  border-radius: 4px 0 0 4px;
+  background: var(--accent);
+  box-shadow: 0 0 14px var(--glow);
+}
+
+.data-sources .source-name {
+  display: block;
+  color: var(--text);
+  font-weight: 600;
+  font-style: normal;
+  margin-bottom: 0.25rem;
+}
+
+/* Tables */
+.table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+table.compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+table.compare th,
+table.compare td {
+  padding: 1rem 1.25rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+table.compare th {
+  background: rgba(59, 130, 246, 0.12);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+table.compare tr:last-child td {
+  border-bottom: none;
+}
+
+table.compare td:first-child {
+  color: var(--muted);
+  width: 38%;
+}
+
+/* Science page */
+.science-block {
+  margin-bottom: 3rem;
+}
+
+.diagram-box {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  border: 1px solid rgba(59, 130, 246, 0.12);
+  margin-top: 1rem;
+}
+
+.formula-visual {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.formula-box {
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: rgba(59, 130, 246, 0.12);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding-left: 1.5rem;
+  border-left: 2px solid rgba(59, 130, 246, 0.35);
+  margin: 1.5rem 0;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 1.75rem;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.5rem;
+  top: 0.35rem;
+  width: 12px;
+  height: 12px;
+  margin-left: -7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--glow);
+}
+
+.timeline-item h4 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+}
+
+.timeline-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Citations */
+.citations {
+  font-size: 0.85rem;
+  color: var(--muted);
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.citations ol {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: auto;
+  padding: 2.5rem 1rem;
+  background: #050810;
+  border-top: 1px solid rgba(59, 130, 246, 0.12);
+}
+
+.footer-inner {
+  width: min(1120px, 100% - 2rem);
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-links a {
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+.footer-note {
+  color: var(--muted);
+  font-size: 0.8rem;
+  max-width: 420px;
+  line-height: 1.5;
+}
+
+/* Scroll fade */
+.fade-in {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Tool page */
+.tool-page {
+  padding: 2.5rem 1rem 4rem;
+}
+
+.tool-card {
+  max-width: 640px;
+  margin-inline: auto;
+  position: relative;
+}
+
+.tool-form-shell {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.tool-card h1 {
+  text-align: center;
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.5rem, 3vw, 1.85rem);
+}
+
+.tool-sub {
+  text-align: center;
+  color: var(--muted);
+  margin: 0 0 2rem;
+  font-size: 0.95rem;
+}
+
+.form-group {
+  margin-bottom: 1.1rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: var(--text);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.form-group .hint {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  color: var(--accent);
+}
+
+.btn-outline:hover {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--accent);
+}
+
+.demo-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.demo-row span {
+  width: 100%;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.25rem;
+}
+
+/* Loading overlay */
+.loading-overlay {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  background: rgba(10, 15, 30, 0.94);
+  backdrop-filter: blur(6px);
+  border-radius: var(--radius);
+}
+
+.loading-overlay.active {
+  display: flex;
+}
+
+.scan-visual {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.scan-ring {
+  position: absolute;
+  inset: 0;
+  border: 3px solid rgba(59, 130, 246, 0.2);
+  border-radius: 50%;
+  border-top-color: var(--accent);
+  animation: spin 1s linear infinite;
+}
+
+.scan-pulse {
+  position: absolute;
+  inset: 15%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.35), transparent 65%);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.scan-brain {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  filter: drop-shadow(0 0 8px var(--glow));
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.loading-text {
+  color: var(--muted);
+  font-size: 0.95rem;
+  max-width: 280px;
+}
+
+/* Results */
+.results-section {
+  display: none;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+.results-section.visible {
+  display: block;
+}
+
+.gauges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.gauge-card {
+  text-align: center;
+}
+
+.gauge-card h3 {
+  font-size: 0.85rem;
+  margin: 0 0 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.gauge-svg-wrap {
+  max-width: 160px;
+  margin: 0 auto 0.75rem;
+}
+
+.gauge-value {
+  font-size: 1.35rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.gauge-explain {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.score-hero {
+  text-align: center;
+  padding: 1.75rem;
+  border-radius: var(--radius-lg);
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  margin-bottom: 1.5rem;
+}
+
+.score-hero .label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.score-hero .big-score {
+  font-size: clamp(3rem, 8vw, 4rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  text-shadow: 0 0 30px rgba(59, 130, 246, 0.25);
+}
+
+.risk-card {
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 1.25rem;
+}
+
+.risk-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.risk-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.disclaimer-box {
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding: 1rem;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+/* Page header (inner pages) */
+.page-header {
+  padding: 3rem 1rem 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.page-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(400px, 80%);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.4), transparent);
+}
+
+.page-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.page-header p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+/* Poiseuille SVG animation */
+.poiseuille-svg {
+  width: 100%;
+  max-width: 520px;
+  margin-inline: auto;
+  display: block;
+}
+
+.flow-line {
+  stroke: var(--accent);
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 8 12;
+  animation: flowdash 1.2s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes flowdash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+/* Team placeholder */
+.team-card {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.team-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.3), rgba(16, 185, 129, 0.2));
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  flex-shrink: 0;
+}
+
+/* Utility */
+.text-muted {
+  color: var(--muted);
+}
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.mb-0 {
+  margin-bottom: 0;
+}
+
+main {
+  flex: 1;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+
+###FILE:js/main.js
+/**
+ * NeuroGuard — global UI: nav, scroll animations, page fade-in
+ */
+(function () {
+  document.body.classList.add("page-ready");
+
+  const navToggle = document.querySelector(".nav-toggle");
+  const navLinks = document.querySelector(".nav-links");
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener("click", function () {
+      const open = navLinks.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        if (window.matchMedia("(max-width: 900px)").matches) {
+          navLinks.classList.remove("open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    });
+
+    document.addEventListener("click", function (e) {
+      if (!navLinks.classList.contains("open")) return;
+      if (navToggle.contains(e.target) || navLinks.contains(e.target)) return;
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  var path = window.location.pathname.split("/").pop() || "index.html";
+  path = path.toLowerCase();
+  if (path === "" || path === "/") path = "index.html";
+
+  document.querySelectorAll(".nav-page").forEach(function (a) {
+    var href = (a.getAttribute("href") || "").split("/").pop().toLowerCase();
+    if (href === path) a.classList.add("active");
+  });
+
+  var fadeEls = document.querySelectorAll(".fade-in");
+  if (fadeEls.length && "IntersectionObserver" in window) {
+    var io = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) en.target.classList.add("visible");
+        });
+      },
+      { root: null, rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
+    );
+    fadeEls.forEach(function (el) {
+      io.observe(el);
+    });
+  } else {
+    fadeEls.forEach(function (el) {
+      el.classList.add("visible");
+    });
+  }
+
+  var counterEl = document.getElementById("statCounter");
+  if (counterEl) {
+    var target = 6;
+    var duration = 2200;
+    var start = null;
+    function tick(ts) {
+      if (!start) start = ts;
+      var p = Math.min(1, (ts - start) / duration);
+      var eased = 1 - Math.pow(1 - p, 3);
+      var n = Math.round(target * eased);
+      counterEl.textContent = String(n);
+      if (p < 1) requestAnimationFrame(tick);
+      else counterEl.textContent = String(target);
+    }
+    var io2 = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          io2.disconnect();
+          requestAnimationFrame(tick);
+        });
+      },
+      { threshold: 0.25 }
+    );
+    io2.observe(counterEl.closest(".counter-block") || counterEl);
+  }
+})();
+
+
+###FILE:js/tool.js
+/**
+ * NeuroGuard — cerebral energy analysis (client-side demo)
+ */
+(function () {
+  var form = document.getElementById("analysisForm");
+  var loading = document.getElementById("loadingOverlay");
+  var results = document.getElementById("resultsSection");
+  var formCard = document.getElementById("toolCardBody");
+
+  if (!form || !loading || !results) return;
+
+  var fields = {
+    cholesterol: document.getElementById("cholesterol"),
+    systolic: document.getElementById("systolic"),
+    diastolic: document.getElementById("diastolic"),
+    glucose: document.getElementById("glucose"),
+    homocysteine: document.getElementById("homocysteine"),
+    age: document.getElementById("age"),
+    smoking: document.getElementById("smoking"),
+    bmi: document.getElementById("bmi"),
+  };
+
+  var presets = {
+    healthy: {
+      cholesterol: 172,
+      systolic: 112,
+      diastolic: 74,
+      glucose: 85,
+      homocysteine: 9,
+      age: 29,
+      smoking: "never",
+      bmi: 23.1,
+    },
+    risk: {
+      cholesterol: 263,
+      systolic: 158,
+      diastolic: 96,
+      glucose: 228,
+      homocysteine: 22,
+      age: 67,
+      smoking: "current",
+      bmi: 34.7,
+    },
+  };
+
+  document.getElementById("demoHealthy")?.addEventListener("click", function () {
+    applyPreset(presets.healthy);
+  });
+  document.getElementById("demoRisk")?.addEventListener("click", function () {
+    applyPreset(presets.risk);
+  });
+
+  function applyPreset(p) {
+    fields.cholesterol.value = p.cholesterol;
+    fields.systolic.value = p.systolic;
+    fields.diastolic.value = p.diastolic;
+    fields.glucose.value = p.glucose;
+    fields.homocysteine.value = p.homocysteine;
+    fields.age.value = p.age;
+    fields.smoking.value = p.smoking;
+    fields.bmi.value = p.bmi;
+  }
+
+  function clamp(x, min, max) {
+    return Math.min(max, Math.max(min, x));
+  }
+
+  function parseNum(el) {
+    var v = parseFloat(el.value);
+    return isNaN(v) ? null : v;
+  }
+
+  function arcLength(pathEl) {
+    if (!pathEl || typeof pathEl.getTotalLength !== "function") return Math.PI * 48;
+    try {
+      var len = pathEl.getTotalLength();
+      /* Hidden SVG paths can report 0 in some engines */
+      return len > 2 ? len : Math.PI * 48;
+    } catch (e) {
+      return Math.PI * 48;
+    }
+  }
+
+  function computeScores(inputs) {
+    var sys = inputs.systolic;
+    var chol = inputs.cholesterol;
+    var glu = inputs.glucose;
+    var homo = inputs.homocysteine;
+    var bmi = inputs.bmi;
+
+    var vfe = clamp(1 - ((sys - 120) * 0.003 + (chol - 200) * 0.001), 0, 1);
+    var noc = clamp(1 - ((glu - 100) * 0.004 + (homo - 15) * 0.01), 0, 1);
+    var isi = clamp(homo * 0.002 + (bmi - 25) * 0.001, 0, 1);
+    var ces = clamp(vfe * 0.4 + noc * 0.4 + (1 - isi) * 0.2, 0, 1);
+
+    return { vascularFlowEfficiency: vfe, neuronalOxygenCoherence: noc, inflammatoryStressIndex: isi, cerebralEnergyScore: ces };
+  }
+
+  function metricColor(kind, value) {
+    if (kind === "vfe") {
+      if (value >= 0.88) return "var(--success)";
+      if (value >= 0.75) return "var(--warning)";
+      return "var(--danger)";
+    }
+    if (kind === "noc") {
+      if (value >= 0.8) return "var(--success)";
+      if (value >= 0.65) return "var(--warning)";
+      return "var(--danger)";
+    }
+    if (kind === "isi") {
+      if (value <= 0.03) return "var(--success)";
+      if (value <= 0.08) return "var(--warning)";
+      return "var(--danger)";
+    }
+    return "var(--accent)";
+  }
+
+  function cesColor(ces) {
+    if (ces >= 0.85) return "var(--success)";
+    if (ces >= 0.7) return "var(--warning)";
+    return "var(--danger)";
+  }
+
+  function riskLabel(ces) {
+    if (ces >= 0.85) {
+      return {
+        title: "Low Risk",
+        body:
+          "Your modeled cerebral energy profile suggests relatively efficient vascular flow, coherent oxygen delivery signaling, and limited inflammatory stress relative to this demo model. This does not rule out disease — only a clinician can interpret your real risk.",
+      };
+    }
+    if (ces >= 0.7 && ces < 0.85) {
+      return {
+        title: "Elevated Risk",
+        body:
+          "One or more modeled pathways (pressure/cholesterol, glucose/homocysteine, or inflammatory load) are pulling your score toward the caution zone. This is a prototype visualization, not a diagnosis — discuss real screening with your physician.",
+      };
+    }
+    return {
+      title: "High Risk",
+      body:
+        "In this demo model, multiple inputs align with higher vascular stress or lower modeled coherence. High risk here is a mathematical flag for education only. Seek professional evaluation for any health concerns.",
+    };
+  }
+
+  function setGaugeArc(pathEl, t) {
+    if (!pathEl) return;
+    var len = arcLength(pathEl);
+    pathEl.style.strokeDasharray = String(len);
+    pathEl.style.strokeDashoffset = String(len * (1 - clamp(t, 0, 1)));
+  }
+
+  function animateGauge(pathEl, target, duration, done) {
+    var start = performance.now();
+    var from = 0;
+    function frame(now) {
+      var p = Math.min(1, (now - start) / duration);
+      var eased = 1 - Math.pow(1 - p, 3);
+      setGaugeArc(pathEl, from + (target - from) * eased);
+      if (p < 1) requestAnimationFrame(frame);
+      else {
+        setGaugeArc(pathEl, target);
+        if (done) done();
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function animateNumber(el, target, decimals, duration) {
+    if (!el) return;
+    var start = performance.now();
+    var from = 0;
+    function frame(now) {
+      var p = Math.min(1, (now - start) / duration);
+      var eased = 1 - Math.pow(1 - p, 3);
+      var v = from + (target - from) * eased;
+      el.textContent = v.toFixed(decimals);
+      if (p < 1) requestAnimationFrame(frame);
+      else el.textContent = target.toFixed(decimals);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  var lastInputs = null;
+  var lastScores = null;
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    var inputs = {
+      cholesterol: parseNum(fields.cholesterol),
+      systolic: parseNum(fields.systolic),
+      diastolic: parseNum(fields.diastolic),
+      glucose: parseNum(fields.glucose),
+      homocysteine: parseNum(fields.homocysteine),
+      age: parseNum(fields.age),
+      bmi: parseNum(fields.bmi),
+      smoking: fields.smoking.value,
+    };
+
+    if (
+      inputs.cholesterol == null ||
+      inputs.systolic == null ||
+      inputs.diastolic == null ||
+      inputs.glucose == null ||
+      inputs.homocysteine == null ||
+      inputs.age == null ||
+      inputs.bmi == null
+    ) {
+      alert("Please fill in all numeric fields with valid numbers.");
+      return;
+    }
+
+    lastInputs = inputs;
+    lastScores = computeScores(inputs);
+
+    loading.classList.add("active");
+    loading.setAttribute("aria-hidden", "false");
+    if (formCard) formCard.setAttribute("aria-busy", "true");
+
+    window.setTimeout(function () {
+      loading.classList.remove("active");
+      loading.setAttribute("aria-hidden", "true");
+      if (formCard) formCard.removeAttribute("aria-busy");
+      results.classList.add("visible");
+      results.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+      var s = lastScores;
+      var vfePath = document.getElementById("gaugeArcVfe");
+      var nocPath = document.getElementById("gaugeArcNoc");
+      var isiPath = document.getElementById("gaugeArcIsi");
+
+      document.getElementById("vfeValue").textContent = "0.00";
+      document.getElementById("nocValue").textContent = "0.00";
+      document.getElementById("isiValue").textContent = "0.00";
+
+      vfePath.style.stroke = metricColor("vfe", s.vascularFlowEfficiency);
+      nocPath.style.stroke = metricColor("noc", s.neuronalOxygenCoherence);
+      isiPath.style.stroke = metricColor("isi", s.inflammatoryStressIndex);
+
+      setGaugeArc(vfePath, 0);
+      setGaugeArc(nocPath, 0);
+      setGaugeArc(isiPath, 0);
+
+      animateGauge(vfePath, s.vascularFlowEfficiency, 900, function () {
+        document.getElementById("vfeValue").textContent = s.vascularFlowEfficiency.toFixed(2);
+      });
+      window.setTimeout(function () {
+        animateGauge(nocPath, s.neuronalOxygenCoherence, 900, function () {
+          document.getElementById("nocValue").textContent = s.neuronalOxygenCoherence.toFixed(2);
+        });
+      }, 120);
+      window.setTimeout(function () {
+        animateGauge(isiPath, s.inflammatoryStressIndex, 900, function () {
+          document.getElementById("isiValue").textContent = s.inflammatoryStressIndex.toFixed(2);
+        });
+      }, 240);
+
+      var big = document.getElementById("cesDisplay");
+      big.style.color = cesColor(s.cerebralEnergyScore);
+      animateNumber(big, s.cerebralEnergyScore, 2, 1400);
+
+      var risk = riskLabel(s.cerebralEnergyScore);
+      var rc = document.getElementById("riskCard");
+      rc.style.borderColor =
+        s.cerebralEnergyScore >= 0.85
+          ? "rgba(16, 185, 129, 0.35)"
+          : s.cerebralEnergyScore >= 0.7
+            ? "rgba(245, 158, 11, 0.35)"
+            : "rgba(239, 68, 68, 0.35)";
+      document.getElementById("riskTitle").textContent = risk.title;
+      document.getElementById("riskBody").textContent = risk.body;
+    }, 2500);
+  });
+
+  document.getElementById("downloadReport")?.addEventListener("click", function () {
+    if (!lastInputs || !lastScores) return;
+    var i = lastInputs;
+    var sc = lastScores;
+    var lines = [
+      "NEUROGUARD — CEREBRAL ENERGY ANALYSIS (DEMO REPORT)",
+      "=====================================================",
+      "",
+      "INPUTS",
+      "------",
+      "Total Cholesterol (mg/dL): " + i.cholesterol,
+      "Blood Pressure Systolic (mmHg): " + i.systolic,
+      "Blood Pressure Diastolic (mmHg): " + i.diastolic,
+      "Fasting Glucose (mg/dL): " + i.glucose,
+      "Homocysteine (µmol/L): " + i.homocysteine,
+      "Age (years): " + i.age,
+      "Smoking: " + i.smoking,
+      "BMI: " + i.bmi,
+      "",
+      "MODELED METRICS (PROTOTYPE FORMULAS)",
+      "-------------------------------------",
+      "Vascular Flow Efficiency: " + sc.vascularFlowEfficiency.toFixed(3),
+      "Neuronal Oxygen Coherence: " + sc.neuronalOxygenCoherence.toFixed(3),
+      "Inflammatory Stress Index: " + sc.inflammatoryStressIndex.toFixed(3),
+      "Cerebral Energy Score: " + sc.cerebralEnergyScore.toFixed(3),
+      "",
+      "INTERPRETATION: " + riskLabel(sc.cerebralEnergyScore).title,
+      "",
+      "DISCLAIMER: NeuroGuard is a research tool and does not constitute medical advice. Consult your physician.",
+    ];
+    var blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "neuroguard-report.txt";
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+})();

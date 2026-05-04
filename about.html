@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Story — NeuroGuard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="NeuroGuard Home"><span class="logo-mark" aria-hidden="true"></span>NeuroGuard</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-page">Home</a></li>
+        <li><a href="tool.html" class="nav-page">Tool</a></li>
+        <li><a href="science.html" class="nav-page">Science</a></li>
+        <li><a href="about.html" class="nav-page">Our Story</a></li>
+        <li><a href="tool.html" class="btn-nav-cta">Run Analysis</a></li>
+      </ul>
+    </nav>
+
+    <header class="page-header fade-in">
+      <h1>Our Story</h1>
+      <p>Why NeuroGuard exists — and what we are trying to prove with physics-first thinking.</p>
+    </header>
+
+    <main class="container section" style="padding-top: 0">
+      <blockquote class="story-pullquote fade-in">
+        <p>
+          My relative was a doctor. They ate well, exercised, had regular checkups — they knew more about health than most people ever will. And they died from a sudden stroke last year with no warning. Not one test, not one checkup, caught what was coming. If our medical system couldn't protect someone who lived inside it, something is fundamentally broken. I built NeuroGuard because every standard checkup is already collecting the data we need — we just haven't been asking the right questions of it.
+        </p>
+      </blockquote>
+
+      <section class="fade-in" style="margin-bottom: 3rem">
+        <h2 class="section-title">The Science</h2>
+        <div class="card card-glow" style="padding: 1.75rem">
+          <h3 style="margin-top: 0; color: var(--accent); font-size: 1.05rem">What cerebrovascular simulation means</h3>
+          <p class="text-muted">
+            In plain English: we translate the numbers on your lab report into a simplified digital model of how blood might move, mix, and deliver oxygen inside the brain’s vascular network. It is not a scan of your arteries — it is a structured thought experiment grounded in flow physics, designed to surface <em>patterns</em> of stress earlier than single-threshold alerts.
+          </p>
+          <h3 style="color: var(--accent); font-size: 1.05rem">Poiseuille’s law and your vessels</h3>
+          <p class="text-muted">
+            Poiseuille’s law relates pressure, vessel radius, length, and fluid viscosity to volumetric flow. Arteries are not rigid glass tubes, but the same intuition applies: small changes in effective radius or upstream pressure can disproportionately change perfusion. NeuroGuard uses that intuition as scaffolding — not as a literal claim about your anatomy.
+          </p>
+          <h3 style="color: var(--accent); font-size: 1.05rem">Why standard checkups miss early stroke risk</h3>
+          <p class="text-muted">
+            Checkups often optimize for binary flags: “above range / below range.” Early vascular stress can sit in a gray zone where each marker is only mildly off — yet combined hemodynamic and metabolic effects are not benign. A composite, flow-aware view is one way to make that gray zone visible in a teaching prototype.
+          </p>
+          <h3 style="color: var(--accent); font-size: 1.05rem">What the three metrics measure</h3>
+          <p class="text-muted mb-0">
+            <strong style="color: var(--text)">Vascular Flow Efficiency</strong> summarizes modeled resistance from pressure and cholesterol drivers.
+            <strong style="color: var(--text)">Neuronal Oxygen Coherence</strong> summarizes modeled stability of oxygen delivery under glucose and homocysteine stress.
+            <strong style="color: var(--text)">Inflammatory Stress Index</strong> summarizes modeled inflammatory load from homocysteine and BMI. Together they feed the <strong style="color: var(--text)">Cerebral Energy Score</strong>.
+          </p>
+        </div>
+      </section>
+
+      <section class="fade-in" style="margin-bottom: 3rem">
+        <h2 class="section-title">What Makes NeuroGuard Different</h2>
+        <p class="section-lead">Traditional risk engines ask different questions than a flow-first simulator.</p>
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Traditional Risk Assessment</th>
+                <th>NeuroGuard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Isolated thresholds on individual labs</td>
+                <td>Combined hemodynamic + metabolic stress pathways</td>
+              </tr>
+              <tr>
+                <td>Static scoring tables</td>
+                <td>Physics-inspired flow framing (Poiseuille-style intuition)</td>
+              </tr>
+              <tr>
+                <td>Binary “normal / abnormal” framing</td>
+                <td>Continuous 0–1 metrics and a single energy score</td>
+              </tr>
+              <tr>
+                <td>Little interpretability for patients</td>
+                <td>Plain-language layer under each modeled output</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="fade-in">
+        <h2 class="section-title">Team</h2>
+        <p class="section-lead">Built for the Congressional App Challenge — placeholder for your name, school, and mentors.</p>
+        <div class="card card-glow team-card">
+          <div class="team-avatar" aria-hidden="true"></div>
+          <div>
+            <h3 style="margin: 0 0 0.35rem; font-size: 1.15rem">Creator / Lead</h3>
+            <p class="text-muted" style="margin: 0">
+              Add your bio, role, and contact. This card uses abstract geometry — no stock photography — to keep the focus on the science narrative.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="tool.html">Tool</a>
+            <a href="science.html">Science</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <p class="footer-note" style="margin-top: 1rem">
+            NeuroGuard is a research prototype built for the Congressional App Challenge. Not a medical device.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
